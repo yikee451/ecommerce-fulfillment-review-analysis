@@ -1,0 +1,5 @@
+table,rows,unique_primary_key,missing_cells
+orders,20000,20000,1022
+order_items,22735,19832,0
+reviews,20000,20000,0
+customers,20000,20000,0

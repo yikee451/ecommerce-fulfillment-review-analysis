@@ -1,0 +1,3 @@
+scenario,negative_review_rate
+baseline,13.214064755619715
+if >21-day orders match 15-21-day negative review rate,9.901976831955709
